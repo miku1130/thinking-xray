@@ -85,6 +85,15 @@ claude plugin test /path/to/thinking-xray
 - 非本地回环或局域网地址只允许 `https://`；如部署在内网自定义域名使用 `http://`，可改用本机反代或 HTTPS。
 - 使用 Claude Code 2.1.335 的 Early Access 函数钩子 API，未来大版本更新若接口变更可能需要适配。
 
+## 交流群
+
+欢迎加入 QQ 交流群，一起交流 Claude Code 思考透视插件的使用体验、自定义翻译 API 配置与开发建议：
+
+- **QQ 群号**：`1076144676`
+- **一键加群**：[点击链接加入 QQ 群 1076144676](https://qm.qq.com/q/ooM4vJfKV2)
+
+[![加入 QQ 群 1076144676](https://img.shields.io/badge/QQ%E7%BE%A4-1076144676-39C5BB?style=for-the-badge&logo=qq&logoColor=white&labelColor=0D1117)](https://qm.qq.com/q/ooM4vJfKV2)
+
 ## License
 
 [MIT](./LICENSE)
