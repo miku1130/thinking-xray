@@ -1,0 +1,37 @@
+{
+  "name": "thinking-xray",
+  "version": "0.3.1",
+  "description": "实时展示主智能体、子智能体与 Workflow 子智能体的思考过程、工具调用，支持自选语言互译与自定义 API/Key/模型",
+  "license": "MIT",
+  "author": {
+    "name": "miku1130"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "apiMode": {
+      "type": "string",
+      "title": "Translation API mode",
+      "description": "builtin uses Claude Code's current session model; openai calls any OpenAI-compatible /chat/completions endpoint; anthropic calls any Anthropic-compatible /v1/messages endpoint.",
+      "options": ["builtin", "openai", "anthropic"],
+      "default": "builtin"
+    },
+    "apiBaseUrl": {
+      "type": "string",
+      "title": "Translation API Base URL",
+      "description": "Base URL for openai or anthropic mode (e.g. https://api.openai.com/v1, https://api.deepseek.com, http://127.0.0.1:11434/v1). Leave empty in builtin mode.",
+      "default": ""
+    },
+    "apiKey": {
+      "type": "string",
+      "title": "Translation API Key",
+      "sensitive": true,
+      "description": "API key for your custom translation endpoint, stored in the OS keychain when set via: echo '{\"apiKey\":\"...\"}' | claude plugin configure thinking-xray --values-stdin (or the /plugin install UI). Bind to the configured apiMode + apiBaseUrl origin."
+    },
+    "apiModel": {
+      "type": "string",
+      "title": "Translation Model ID",
+      "description": "Model ID used for translation (e.g. gpt-4o-mini, deepseek-chat, claude-haiku-4-5). Optional in builtin mode (defaults to haiku).",
+      "default": ""
+    }
+  }
+}
